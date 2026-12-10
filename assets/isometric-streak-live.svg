@@ -52,18 +52,18 @@
   <text x="58" y="72" class="kicker">GitHub Streak</text>
   <text x="58" y="118" class="title">Six-Month Isometric Timeline</text>
   <text x="58" y="150" class="copy">Every tower is a day. Height and number show daily edits across the last six months.</text>
-  <text x="58" y="175" class="tiny">Range: Jun 10 - Dec 09, 2026. Auto-generated from the public GitHub contribution calendar.</text>
+  <text x="58" y="175" class="tiny">Range: Jun 11 - Dec 10, 2026. Auto-generated from the public GitHub contribution calendar.</text>
 
   <g transform="translate(730 54)">
     <rect width="172" height="112" rx="22" fill="url(#panel)" filter="url(#shadow)" />
     <text x="22" y="34" class="stat-label">Current streak</text>
     <text x="22" y="75" class="stat-value">0 days</text>
-    <text x="22" y="96" class="stat-note">through Dec 09</text>
+    <text x="22" y="96" class="stat-note">through Dec 10</text>
   </g>
   <g transform="translate(924 54)">
     <rect width="204" height="112" rx="22" fill="#ffffff" stroke="#dbeafe" filter="url(#shadow)" />
     <text x="22" y="34" class="mini-label">Six-month total</text>
-    <text x="22" y="73" class="mini-value">285</text>
+    <text x="22" y="73" class="mini-value">277</text>
     <text x="22" y="94" class="tiny">contributions</text>
   </g>
   <g transform="translate(730 186)">
@@ -74,7 +74,7 @@
   <g transform="translate(924 186)">
     <rect width="204" height="74" rx="18" fill="#ffffff" stroke="#dbeafe" />
     <text x="22" y="30" class="mini-label">Active days / peak</text>
-    <text x="22" y="52" class="mini-value" style="font-size:18px">120 active days</text>
+    <text x="22" y="52" class="mini-value" style="font-size:18px">119 active days</text>
     <text x="22" y="67" class="tiny">Peak: 22 on Jul 04</text>
   </g>
 
@@ -91,13 +91,7 @@
     <polygon points="94,337 109,344 94,351 79,344" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
 <polygon points="94,374 109,381 94,388 79,381" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
 <polygon points="94,411 109,418 94,425 79,418" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
-<g class="tower">
-<title>Jun 10: 8 edits</title>
-<polygon points="79,407 94,415 94,463 79,455" fill="#16a34a" />
-<polygon points="109,407 94,415 94,463 109,455" fill="#15803d" />
-<polygon points="94,399 109,407 94,415 79,407" fill="#4ade80" />
-<text x="94" y="395" class="count">8</text>
-</g>
+<polygon points="94,448 109,455 94,462 79,455" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
 <g class="tower">
 <title>Jun 11: 1 edit</title>
 <polygon points="79,472 94,480 94,500 79,492" fill="#86efac" />
@@ -994,6 +988,7 @@
 <polygon points="1108,374 1123,381 1108,388 1093,381" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
 <polygon points="1108,411 1123,418 1108,425 1093,418" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
 <polygon points="1108,448 1123,455 1108,462 1093,455" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
+<polygon points="1108,485 1123,492 1108,499 1093,492" fill="#dbeafe" stroke="#bfdbfe" stroke-width="0.8" opacity="0.86" />
     <text x="94" y="640" class="date">Jun 07</text>
 <text x="250" y="640" class="date">Jul 05</text>
 <text x="406" y="640" class="date">Aug 02</text>
@@ -1001,8 +996,8 @@
 <text x="757" y="640" class="date">Oct 04</text>
 <text x="913" y="640" class="date">Nov 01</text>
 <text x="1108" y="640" class="date">Dec 06</text>
-<text x="1108" y="640" class="date">Dec 09</text>
+<text x="1108" y="640" class="date">Dec 10</text>
     <text x="82" y="714" class="axis">Numbers above active towers are daily edits. Month and week labels make the six-month timeline readable.</text>
-    <text x="972" y="714" class="axis">Updated: 2026-12-09 09:22 UTC</text>
+    <text x="972" y="714" class="axis">Updated: 2026-12-10 02:17 UTC</text>
   </g>
 </svg>
